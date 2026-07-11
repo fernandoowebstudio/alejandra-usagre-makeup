@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ============================================================
+     TÍTULO Y DESCRIPCIÓN (SEO)
+     Esto es lo que aparece en la pestaña del navegador y en Google.
+     EDITA AQUÍ: nombre, ciudad y descripción corta del negocio.
+     ============================================================ -->
+<title>Alejandra Usagre | Maquilladora Profesional en Utrera, Sevilla</title>
+<meta name="description" content="Maquillaje profesional personalizado para bodas, invitadas y eventos en Utrera (Sevilla). Servicio a domicilio. Reserva tu cita por WhatsApp.">
+<meta name="keywords" content="maquilladora Utrera, maquillaje novias Sevilla, maquillaje invitadas, maquillaje eventos Utrera, Alejandra Usagre">
+<meta property="og:title" content="Alejandra Usagre | Maquilladora Profesional">
+<meta property="og:description" content="Maquillaje personalizado para bodas, invitadas y eventos en Utrera, Sevilla.">
+<meta property="og:type" content="website">
+
+<!-- ============================================================
+     FAVICON (icono de la pestaña del navegador)
+     Para cambiarlo: sustituye los archivos dentro de /favicon/
+     manteniendo los mismos nombres (ver README.txt).
+     ============================================================ -->
+<link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+<link rel="shortcut icon" href="favicon/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon/android-chrome-192x192.png">
+
+<!-- Tipografías (Google Fonts). Para cambiarlas, ver css/style.css -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+
+<!-- Precarga de la foto principal (mejora la velocidad de carga percibida) -->
+<link rel="preload" as="image" href="images/hero.webp" fetchpriority="high">
+</head>
+<body>
+
+<!-- ===== PANTALLA DE CARGA ===== -->
+<div class="loader" id="loader">
+  <div class="loader-mark">AU</div>
+</div>
+
+<!-- ============================================================
+     CABECERA / MENÚ
+     ============================================================ -->
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="#inicio" class="brand">
+      <img src="images/logo.webp" alt="Alejandra Usagre Makeup Artist" class="brand-mark">
+      <!-- EDITA AQUÍ: nombre que aparece junto al logo -->
+      <span class="brand-text">Alejandra&nbsp;Usagre</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#sobre-mi">Sobre&nbsp;mí</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#galeria">Galería</a>
+      <a href="#opiniones">Opiniones</a>
+      <a href="#faq">Preguntas</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <!-- Botón de reserva rápida. El número de WhatsApp se gestiona
+         automáticamente desde js/script.js (ver CONFIG al inicio del archivo) -->
+    <a href="https://wa.me/34654997496?text=Hola%20Alejandra%2C%20me%20gustar%C3%ADa%20reservar%20una%20cita" target="_blank" rel="noopener" class="btn btn-primary btn-nav wa-link">Reservar cita</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============================================================
+     PORTADA (HERO)
+     EDITA AQUÍ: título principal, subtítulo y foto de portada.
+     Para cambiar la foto: sustituye images/hero.webp (ver README.txt)
+     ============================================================ -->
+<section class="hero" id="inicio">
+  <div class="hero-bg-shape" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <div class="hero-copy" data-reveal>
+      <p class="eyebrow">Maquilladora profesional · Utrera, Sevilla</p>
+
+      <!-- EDITA AQUÍ: titular principal de la web -->
+      <h1 class="hero-title">Realza tu belleza<br> con un maquillaje<br><em>profesional</em></h1>
+
+      <!-- EDITA AQUÍ: frase/subtítulo debajo del título -->
+      <p class="hero-sub">Maquillaje personalizado para bodas, invitadas, eventos y ocasiones especiales. Cada rostro es distinto, y cada maquillaje también debería serlo.</p>
+
+      <div class="hero-actions">
+        <a href="https://wa.me/34654997496?text=Hola%20Alejandra%2C%20me%20gustar%C3%ADa%20reservar%20una%20cita" target="_blank" rel="noopener" class="btn btn-primary wa-link">
+          <svg viewBox="0 0 24 24" class="icon-wa" aria-hidden="true"><path d="M17.6 6.3A8.9 8.9 0 0 0 3.6 17l-1.2 4.5 4.6-1.2A9 9 0 1 0 17.6 6.3ZM12 19.4a7.4 7.4 0 0 1-3.8-1l-.3-.2-2.7.7.7-2.6-.2-.3a7.4 7.4 0 1 1 6.3 3.4Zm4-5.5c-.2-.1-1.3-.6-1.5-.7-.2-.1-.3-.1-.5.1s-.6.7-.8.9-.3.2-.5.1a6 6 0 0 1-1.8-1.1 6.7 6.7 0 0 1-1.2-1.5c-.1-.2 0-.4.1-.5l.4-.4.2-.3v-.3l-.6-1.5c-.2-.4-.3-.3-.5-.3h-.4a.9.9 0 0 0-.6.3 2.6 2.6 0 0 0-.8 2 4.6 4.6 0 0 0 1 2.4 10.3 10.3 0 0 0 4 3.5c.5.2 1 .4 1.3.5a3.1 3.1 0 0 0 1.4.1 2.3 2.3 0 0 0 1.5-1.1c.2-.3.2-.6.1-.7s-.2-.2-.4-.3Z"/></svg>
+          Reservar cita por WhatsApp
+        </a>
+        <a href="#galeria" class="btn btn-ghost">Ver trabajos</a>
+      </div>
+
+      <!-- EDITA AQUÍ: los 3 datos destacados debajo de los botones -->
+      <div class="hero-trust">
+        <div class="trust-item">
+          <span class="trust-num">100%</span>
+          <span class="trust-label">Personalizado</span>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <span class="trust-num">Utrera</span>
+          <span class="trust-label">+ a domicilio</span>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <span class="trust-num">Novias</span>
+          <span class="trust-label">Invitadas · Eventos</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-media" data-reveal>
+      <div class="hero-frame">
+        <!-- FOTO DE PORTADA: sustituye images/hero.webp por otra imagen
+             con el MISMO NOMBRE para cambiarla sin tocar el código -->
+        <img src="images/hero.webp" alt="Alejandra Usagre, maquilladora profesional en Utrera" class="hero-photo" width="700" height="1500" fetchpriority="high">
+      </div>
+      <div class="hero-media-badge">
+        <span class="badge-script">Alejandra Usagre</span>
+        <span class="badge-line">Makeup Artist</span>
+      </div>
+    </div>
+  </div>
+  <a href="#sobre-mi" class="scroll-cue" aria-label="Bajar a la siguiente sección">
+    <span></span>
+  </a>
+</section>
+
+<!-- ============================================================
+     SOBRE MÍ
+     EDITA AQUÍ: el texto de presentación y la foto (images/about.webp)
+     ============================================================ -->
+<section class="about" id="sobre-mi">
+  <div class="container about-inner">
+    <div class="about-media" data-reveal>
+      <img src="images/about.webp" alt="Detalle de maquillaje realizado por Alejandra Usagre" loading="lazy">
+      <div class="about-media-frame" aria-hidden="true"></div>
+    </div>
+    <div class="about-copy" data-reveal>
+      <p class="eyebrow">Sobre mí</p>
+      <h2 class="section-title">Maquillaje con esencia propia, para cada mujer</h2>
+
+      <!-- EDITA AQUÍ: párrafos de presentación -->
+      <p class="about-text">Soy Alejandra, una maquilladora de Utrera que comienza este proyecto con muchísima ilusión. Desde siempre me ha apasionado el mundo del maquillaje, y disfruto ayudando a que cada persona se sienta especial y segura de sí misma el día de su cita.</p>
+      <p class="about-text">Cada maquillaje está pensado de forma personalizada: estudio tus rasgos, tu piel y el momento que vas a vivir para resaltar tu belleza natural, nunca para transformarla en algo que no eres. Espero acompañarte muy pronto en uno de tus días más especiales. <span class="about-spark">✨</span></p>
+
+      <a href="https://www.instagram.com/aleejandrausagre" target="_blank" rel="noopener" class="ig-link ig-link-full">
+        <svg viewBox="0 0 24 24" class="icon-ig" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 2 .3 2.4.5a4.9 4.9 0 0 1 1.8 1.2 4.9 4.9 0 0 1 1.2 1.8c.2.4.4 1.2.5 2.4.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 2-.5 2.4a4.9 4.9 0 0 1-1.2 1.8 4.9 4.9 0 0 1-1.8 1.2c-.4.2-1.2.4-2.4.5-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-2-.3-2.4-.5a4.9 4.9 0 0 1-1.8-1.2 4.9 4.9 0 0 1-1.2-1.8c-.2-.4-.4-1.2-.5-2.4-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.9c.1-1.2.3-2 .5-2.4a4.9 4.9 0 0 1 1.2-1.8 4.9 4.9 0 0 1 1.8-1.2c.4-.2 1.2-.4 2.4-.5 1.3-.1 1.7-.1 4.9-.1M12 0C8.7 0 8.3 0 7 .1c-1.3.1-2.2.3-3 .6a7.1 7.1 0 0 0-2.6 1.7A7.1 7.1 0 0 0 .7 4.9c-.3.8-.5 1.7-.6 3C0 9.2 0 9.6 0 12.9s0 3.7.1 5c.1 1.3.3 2.2.6 3a7.1 7.1 0 0 0 1.7 2.6 7.1 7.1 0 0 0 2.6 1.7c.8.3 1.7.5 3 .6 1.3.1 1.7.1 5 .1s3.7 0 5-.1c1.3-.1 2.2-.3 3-.6a7.1 7.1 0 0 0 2.6-1.7 7.1 7.1 0 0 0 1.7-2.6c.3-.8.5-1.7.6-3 .1-1.3.1-1.7.1-5s0-3.7-.1-5c-.1-1.3-.3-2.2-.6-3a7.1 7.1 0 0 0-1.7-2.6A7.1 7.1 0 0 0 20.9.7c-.8-.3-1.7-.5-3-.6C16.6 0 16.2 0 12.9 0Zm0 5.8a6.1 6.1 0 1 0 0 12.2 6.1 6.1 0 0 0 0-12.2Zm0 10.1a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.4-10.3a1.4 1.4 0 1 1-2.8 0 1.4 1.4 0 0 1 2.8 0Z"/></svg>
+        <!-- EDITA AQUÍ: usuario de Instagram (también en el pie de página) -->
+        <span data-cfg="instagramHandle">@aleejandrausagre</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SERVICIOS Y TARIFAS
+     EDITA AQUÍ: cada tarjeta tiene su título, descripción y foto
+     (images/servicio-XXXX.webp). Los precios reales (estudio y
+     domicilio) se muestran en el bloque "TARIFAS" justo debajo de
+     las tarjetas, en las clases "pricing-amount".
+     ============================================================ -->
+<section class="services" id="servicios">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow eyebrow-center">Servicios</p>
+      <h2 class="section-title center">Un maquillaje para cada ocasión</h2>
+      <p class="section-sub center">Precios orientativos. Cada servicio incluye una valoración previa de piel, estilo y necesidades.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <!-- ---- SERVICIO 1: NOVIAS ---- -->
+      <article class="service-card" data-reveal>
+        <div class="service-media">
+          <img src="images/servicio-novia.webp" alt="Maquillaje de novia realizado por Alejandra Usagre" loading="lazy">
+        </div>
+        <div class="service-body">
+          <h3>Novias</h3>
+          <p>Maquillaje nupcial de larga duración, con prueba previa incluida para que llegues al gran día sin ninguna duda.</p>
+          <div class="service-foot">
+            <a href="https://wa.me/34654997496?text=Hola%20Alejandra%2C%20quiero%20informaci%C3%B3n%20sobre%20maquillaje%20de%20novia" target="_blank" rel="noopener" class="service-cta wa-link">Consultar presupuesto →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ---- SERVICIO 2: INVITADAS ---- -->
+      <article class="service-card" data-reveal>
+        <div class="service-media">
+          <img src="images/servicio-invitada.webp" alt="Maquillaje de invitada de boda" loading="lazy">
+        </div>
+        <div class="service-body">
+          <h3>Invitadas</h3>
+          <p>Maquillaje elegante y duradero, adaptado al vestido y al estilismo, para brillar sin restar protagonismo a la novia.</p>
+          <div class="service-foot">
+            <a href="https://wa.me/34654997496?text=Hola%20Alejandra%2C%20quiero%20informaci%C3%B3n%20sobre%20maquillaje%20de%20invitada" target="_blank" rel="noopener" class="service-cta wa-link">Consultar disponibilidad →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ---- SERVICIO 3: EVENTOS ---- -->
+      <article class="service-card" data-reveal>
+        <div class="service-media">
+          <img src="images/servicio-evento.webp" alt="Maquillaje de fiesta para eventos" loading="lazy">
+        </div>
+        <div class="service-body">
+          <h3>Eventos</h3>
+          <p>Comuniones, bautizos, graduaciones o cualquier celebración especial: un maquillaje a la altura del momento.</p>
+          <div class="service-foot">
+            <a href="https://wa.me/34654997496?text=Hola%20Alejandra%2C%20quiero%20informaci%C3%B3n%20sobre%20maquillaje%20para%20un%20evento" target="_blank" rel="noopener" class="service-cta wa-link">Consultar disponibilidad →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ---- SERVICIO 4: SESIONES DE FOTOS ---- -->
+      <article class="service-card" data-reveal>
+        <div class="service-media">
+          <img src="images/servicio-fotos.webp" alt="Maquillaje editorial para sesión de fotos" loading="lazy">
+        </div>
+        <div class="service-body">
+          <h3>Sesiones de fotos</h3>
+          <p>Maquillaje pensado para cámara: acabado impecable que aguanta luces, flashes y horas de sesión.</p>
+          <div class="service-foot">
+            <a href="https://wa.me/34654997496?text=Hola%20Alejandra%2C%20quiero%20informaci%C3%B3n%20sobre%20maquillaje%20para%20sesi%C3%B3n%20de%20fotos" target="_blank" rel="noopener" class="service-cta wa-link">Consultar disponibilidad →</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- ============================================================
+         TARIFAS
+         EDITA AQUÍ: los dos precios principales de la web (estudio y
+         domicilio) y la nota sobre bodas / servicios especiales.
+         Estos precios aplican a maquillaje de invitada, evento y
+         sesión de fotos. Las bodas siempre llevan presupuesto aparte.
+         ============================================================ -->
+    <div class="pricing-block" data-reveal>
+      <div class="pricing-card">
+        <span class="pricing-label">En estudio</span>
+        <!-- PRECIO: edita el importe de aquí -->
+        <span class="pricing-amount">20€</span>
+        <p class="pricing-desc">Cita en el estudio de Alejandra, en Utrera.</p>
+      </div>
+      <div class="pricing-divider" aria-hidden="true"></div>
+      <div class="pricing-card">
+        <span class="pricing-label">A domicilio</span>
+        <!-- PRECIO: edita el importe de aquí -->
+        <span class="pricing-amount">25€</span>
+        <p class="pricing-desc">Alejandra se desplaza hasta tu domicilio con todo el material.</p>
+      </div>
+    </div>
+
+    <!-- NOTA IMPORTANTE: edita este texto si cambian las condiciones -->
+    <p class="services-note" data-reveal>Para bodas y otros servicios especiales, consultar presupuesto.</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     GALERÍA
+     EDITA AQUÍ: para añadir/cambiar fotos, sustituye los archivos
+     images/galeria1.webp a images/galeria10.webp (ver README.txt
+     para añadir más de 10 fotos).
+     ============================================================ -->
+<section class="gallery" id="galeria">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow eyebrow-center">Portfolio</p>
+      <h2 class="section-title center">Trabajos reales</h2>
+      <p class="section-sub center">Una selección de maquillajes realizados por Alejandra. Cada rostro, una historia distinta.</p>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid" data-reveal>
+      <button class="gallery-item span-2" data-img="images/galeria1.webp" aria-label="Ampliar fotografía 1">
+        <img src="images/galeria1.webp" alt="Maquillaje natural con acabado luminoso" loading="lazy">
+      </button>
+      <button class="gallery-item" data-img="images/galeria5.webp" aria-label="Ampliar fotografía 2">
+        <img src="images/galeria5.webp" alt="Maquillaje de ojos verde esmeralda" loading="lazy">
+      </button>
+      <button class="gallery-item" data-img="images/galeria4.webp" aria-label="Ampliar fotografía 3">
+        <img src="images/galeria4.webp" alt="Maquillaje de ojos verde con delineado gráfico" loading="lazy">
+      </button>
+      <button class="gallery-item" data-img="images/galeria3.webp" aria-label="Ampliar fotografía 4">
+        <img src="images/galeria3.webp" alt="Maquillaje ahumado en tonos tierra" loading="lazy">
+      </button>
+      <button class="gallery-item span-2" data-img="images/galeria8.webp" aria-label="Ampliar fotografía 5">
+        <img src="images/galeria8.webp" alt="Maquillaje de novia con tocado floral" loading="lazy">
+      </button>
+      <button class="gallery-item" data-img="images/galeria6.webp" aria-label="Ampliar fotografía 6">
+        <img src="images/galeria6.webp" alt="Maquillaje de fiesta con smokey eyes dorado" loading="lazy">
+      </button>
+      <button class="gallery-item" data-img="images/galeria7.webp" aria-label="Ampliar fotografía 7">
+        <img src="images/galeria7.webp" alt="Maquillaje de fiesta con delineado morado" loading="lazy">
+      </button>
+      <button class="gallery-item" data-img="images/galeria9.webp" aria-label="Ampliar fotografía 8">
+        <img src="images/galeria9.webp" alt="Maquillaje elegante con labios nude" loading="lazy">
+      </button>
+      <button class="gallery-item span-2" data-img="images/galeria10.webp" aria-label="Ampliar fotografía 9">
+        <img src="images/galeria10.webp" alt="Maquillaje de fiesta con labios fucsia" loading="lazy">
+      </button>
+      <button class="gallery-item" data-img="images/galeria2.webp" aria-label="Ampliar fotografía 10">
+        <img src="images/galeria2.webp" alt="Maquillaje de fiesta en tonos dorados y burdeos" loading="lazy">
+      </button>
+    </div>
+
+    <div class="gallery-cta" data-reveal>
+      <p>¿Te gusta lo que ves? Reservemos tu fecha.</p>
+      <a href="https://wa.me/34654997496?text=Hola%20Alejandra%2C%20he%20visto%20tu%20portfolio%20y%20me%20gustar%C3%ADa%20reservar%20una%20cita" target="_blank" rel="noopener" class="btn btn-primary wa-link">Reservar cita por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     OPINIONES (testimonios ficticios de ejemplo)
+     EDITA AQUÍ: sustituye por opiniones reales de clientas cuando
+     las tengas. Cada tarjeta es un bloque <article class="review-card">.
+     ============================================================ -->
+<section class="reviews" id="opiniones">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow eyebrow-center">Opiniones</p>
+      <h2 class="section-title center">Lo que dicen mis clientas</h2>
+      <p class="section-sub reviews-disclaimer center">Testimonios ilustrativos, a la espera de reseñas reales de clientas — se actualizarán en cuanto estén disponibles.</p>
+    </div>
+
+    <div class="reviews-track" data-reveal>
+      <article class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Alejandra consiguió el maquillaje natural que buscaba para mi boda. Me sentí yo misma, pero en mi mejor versión. Aguantó perfecto todo el día."</p>
+        <span class="review-name">— María, novia (testimonio ilustrativo)</span>
+      </article>
+      <article class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Fui como invitada a una boda y no sabía qué estilo pedir. Alejandra me asesoró y acertó totalmente con mi tono de piel y mi vestido."</p>
+        <span class="review-name">— Carmen, invitada (testimonio ilustrativo)</span>
+      </article>
+      <article class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Muy profesional y puntual. El trato cercano hace que te sientas cómoda desde el primer minuto. Repetiré seguro."</p>
+        <span class="review-name">— Lucía, evento (testimonio ilustrativo)</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PREGUNTAS FRECUENTES
+     EDITA AQUÍ: cada bloque .faq-item es una pregunta. Copia un
+     bloque completo para añadir una pregunta nueva.
+     ============================================================ -->
+<section class="faq" id="faq">
+  <div class="container faq-inner">
+    <div class="section-head faq-head" data-reveal>
+      <p class="eyebrow">Preguntas frecuentes</p>
+      <h2 class="section-title">Resolvemos tus dudas</h2>
+      <p class="section-sub">Si tienes cualquier otra pregunta, escríbeme directamente por WhatsApp.</p>
+      <a href="https://wa.me/34654997496" target="_blank" rel="noopener" class="btn btn-outline wa-link">Escribir por WhatsApp</a>
+    </div>
+
+    <div class="faq-list" data-reveal>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span>¿Cómo reservo mi cita?</span>
+          <span class="faq-icon"></span>
+        </button>
+        <div class="faq-answer">
+          <p>Muy fácil: escríbeme por WhatsApp indicando la fecha, el tipo de servicio (novia, invitada, evento o sesión de fotos) y la ubicación. Te confirmaré disponibilidad y todos los detalles.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span>¿Cuánto dura el maquillaje?</span>
+          <span class="faq-icon"></span>
+        </button>
+        <div class="faq-answer">
+          <p>El maquillaje de novia suele llevar entre 60 y 90 minutos. El de invitada o evento entre 30 y 45 minutos. Siempre reservamos tiempo suficiente para que no haya prisas.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span>¿Realizas desplazamientos?</span>
+          <span class="faq-icon"></span>
+        </button>
+        <div class="faq-answer">
+          <p>Sí, ofrezco servicio a domicilio en Utrera y alrededores. Para otras localizaciones, consulta disponibilidad y posible suplemento por desplazamiento.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span>¿Qué necesito preparar antes de la cita?</span>
+          <span class="faq-icon"></span>
+        </button>
+        <div class="faq-answer">
+          <p>Es recomendable llegar con la piel limpia e hidratada. Si tienes alguna alergia, producto que evitar o referencia de estilo, coméntamelo antes para prepararlo todo con antelación.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span>¿Ofreces prueba de maquillaje para novias?</span>
+          <span class="faq-icon"></span>
+        </button>
+        <div class="faq-answer">
+          <p>Sí, para bodas es muy recomendable realizar una prueba previa. Así definimos juntas el estilo, ajustamos cualquier detalle y llegas al gran día con total tranquilidad.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span>¿Cómo se reserva la fecha en firme?</span>
+          <span class="faq-icon"></span>
+        </button>
+        <div class="faq-answer">
+          <p>Las fechas se confirman por WhatsApp según disponibilidad. Para eventos con mucha demanda (como fines de semana de bodas) se recomienda reservar con la mayor antelación posible.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACTO
+     EDITA AQUÍ: dirección visible y datos del formulario.
+     El teléfono, email, Instagram y horario se rellenan
+     AUTOMÁTICAMENTE desde js/script.js (bloque CONFIG al principio
+     del archivo) — cámbialos solo ahí y se actualizan en toda la web.
+     ============================================================ -->
+<section class="contact" id="contacto">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow eyebrow-center">Contacto</p>
+      <h2 class="section-title center">Hablemos de tu fecha especial</h2>
+      <p class="section-sub center">Estoy en Utrera (Sevilla), con servicio a domicilio. Elige la forma de contacto que prefieras.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-card contact-primary" data-reveal>
+        <svg viewBox="0 0 24 24" class="icon-wa-lg" aria-hidden="true"><path d="M17.6 6.3A8.9 8.9 0 0 0 3.6 17l-1.2 4.5 4.6-1.2A9 9 0 1 0 17.6 6.3ZM12 19.4a7.4 7.4 0 0 1-3.8-1l-.3-.2-2.7.7.7-2.6-.2-.3a7.4 7.4 0 1 1 6.3 3.4Zm4-5.5c-.2-.1-1.3-.6-1.5-.7-.2-.1-.3-.1-.5.1s-.6.7-.8.9-.3.2-.5.1a6 6 0 0 1-1.8-1.1 6.7 6.7 0 0 1-1.2-1.5c-.1-.2 0-.4.1-.5l.4-.4.2-.3v-.3l-.6-1.5c-.2-.4-.3-.3-.5-.3h-.4a.9.9 0 0 0-.6.3 2.6 2.6 0 0 0-.8 2 4.6 4.6 0 0 0 1 2.4 10.3 10.3 0 0 0 4 3.5c.5.2 1 .4 1.3.5a3.1 3.1 0 0 0 1.4.1 2.3 2.3 0 0 0 1.5-1.1c.2-.3.2-.6.1-.7s-.2-.2-.4-.3Z"/></svg>
+        <h3>Reserva directa</h3>
+        <p>La forma más rápida de confirmar tu cita. Respondo en cuanto puedo.</p>
+        <!-- El número de teléfono visible se rellena desde js/script.js -->
+        <a href="https://wa.me/34654997496?text=Hola%20Alejandra%2C%20me%20gustar%C3%ADa%20reservar%20una%20cita" target="_blank" rel="noopener" class="btn btn-primary-inverse wa-link"><span data-cfg="telefono">654 997 496</span></a>
+      </div>
+
+      <div class="contact-card" data-reveal>
+        <h3>Escríbeme</h3>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <input type="text" name="nombre" placeholder="Tu nombre" required>
+            <input type="tel" name="telefono" placeholder="Tu teléfono">
+          </div>
+          <input type="email" name="email" placeholder="Tu correo electrónico" required>
+          <select name="servicio" required>
+            <option value="" disabled selected>Tipo de servicio</option>
+            <option value="novia">Maquillaje de novia</option>
+            <option value="invitada">Maquillaje de invitada</option>
+            <option value="evento">Evento</option>
+            <option value="fotos">Sesión de fotos</option>
+            <option value="otro">Otro</option>
+          </select>
+          <textarea name="mensaje" placeholder="Cuéntame la fecha y los detalles de tu cita" rows="3" required></textarea>
+          <button type="submit" class="btn btn-primary btn-full">Enviar mensaje</button>
+          <p class="form-note" id="formNote"></p>
+        </form>
+      </div>
+
+      <div class="contact-card" data-reveal>
+        <h3>Otros datos</h3>
+        <ul class="contact-list">
+          <li>
+            <svg viewBox="0 0 24 24" class="icon-sm"><path d="M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
+            <!-- EDITA AQUÍ: dirección (recuerda actualizar también el mapa más abajo) -->
+            <span>Calle Camino de Parpagón, 39 · Utrera (Sevilla)</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" class="icon-sm"><path d="M12 2 2 8l10 6 10-6-10-6Zm0 8.5L4 6l8-4.8L20 6l-8 4.5ZM2 10v6l10 6 10-6v-6l-10 6-10-6Z"/></svg>
+            <span>También ofrezco servicio a domicilio</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" class="icon-sm"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg>
+            <!-- Email: se rellena automáticamente desde js/script.js -->
+            <a href="mailto:alejandrausagremontes1@gmail.com" class="email-link"><span data-cfg="email">alejandrausagremontes1@gmail.com</span></a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" class="icon-sm"><path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm5 17a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4ZM7 4v13h10V4H7Z"/></svg>
+            <a href="https://www.instagram.com/aleejandrausagre" target="_blank" rel="noopener"><span data-cfg="instagramHandle">@aleejandrausagre</span></a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- MAPA: si cambias la dirección arriba, actualiza también esta URL.
+         Ver README.txt → "Cómo cambiar la dirección del mapa" -->
+    <div class="map-wrap" data-reveal>
+      <iframe
+        title="Ubicación de Alejandra Usagre Makeup Artist en Utrera"
+        src="https://www.google.com/maps?q=Calle+Camino+de+Parpag%C3%B3n+39,+Utrera,+Sevilla&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PIE DE PÁGINA
+     EDITA AQUÍ: horario. El resto (teléfono, email, Instagram,
+     dirección) se repite del contacto — para cambiarlos usa
+     js/script.js (teléfono/email/Instagram) o busca y sustituye
+     el texto de dirección en este bloque.
+     ============================================================ -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="images/logo-dark.webp" alt="Alejandra Usagre Makeup Artist" class="footer-logo">
+      <p>Maquillaje personalizado en Utrera (Sevilla) y a domicilio.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="https://www.instagram.com/aleejandrausagre" target="_blank" rel="noopener"><span data-cfg="instagramHandle">@aleejandrausagre</span></a></li>
+        <li><a href="https://wa.me/34654997496" target="_blank" rel="noopener" class="wa-link"><span data-cfg="telefono">654 997 496</span></a></li>
+        <li><a href="mailto:alejandrausagremontes1@gmail.com" class="email-link"><span data-cfg="email">alejandrausagremontes1@gmail.com</span></a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Ubicación</h4>
+      <ul>
+        <!-- EDITA AQUÍ: dirección -->
+        <li>Calle Camino de Parpagón, 39</li>
+        <li>Utrera (Sevilla)</li>
+        <li>Servicio a domicilio</li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Horario</h4>
+      <ul>
+        <!-- EDITA AQUÍ: horario de atención -->
+        <li>Consultar disponibilidad</li>
+        <li>por WhatsApp</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <!-- EDITA AQUÍ: nombre y año del copyright -->
+      <p>© 2026 Alejandra Usagre. Todos los derechos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== BOTÓN FLOTANTE DE WHATSAPP ===== -->
+<a href="https://wa.me/34654997496?text=Hola%20Alejandra%2C%20me%20gustar%C3%ADa%20reservar%20una%20cita" target="_blank" rel="noopener" class="wa-float wa-link" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 6.3A8.9 8.9 0 0 0 3.6 17l-1.2 4.5 4.6-1.2A9 9 0 1 0 17.6 6.3ZM12 19.4a7.4 7.4 0 0 1-3.8-1l-.3-.2-2.7.7.7-2.6-.2-.3a7.4 7.4 0 1 1 6.3 3.4Zm4-5.5c-.2-.1-1.3-.6-1.5-.7-.2-.1-.3-.1-.5.1s-.6.7-.8.9-.3.2-.5.1a6 6 0 0 1-1.8-1.1 6.7 6.7 0 0 1-1.2-1.5c-.1-.2 0-.4.1-.5l.4-.4.2-.3v-.3l-.6-1.5c-.2-.4-.3-.3-.5-.3h-.4a.9.9 0 0 0-.6.3 2.6 2.6 0 0 0-.8 2 4.6 4.6 0 0 0 1 2.4 10.3 10.3 0 0 0 4 3.5c.5.2 1 .4 1.3.5a3.1 3.1 0 0 0 1.4.1 2.3 2.3 0 0 0 1.5-1.1c.2-.3.2-.6.1-.7s-.2-.2-.4-.3Z"/></svg>
+</a>
+
+<!-- ===== VENTANA EMERGENTE PARA VER FOTOS DE LA GALERÍA EN GRANDE ===== -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar">&times;</button>
+  <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Anterior">&#10094;</button>
+  <img src="" alt="" id="lightboxImg">
+  <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Siguiente">&#10095;</button>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
